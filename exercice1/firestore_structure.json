@@ -1,0 +1,53 @@
+{
+  "collection": "diagnostics",
+  "documents": [
+    {
+      "userId": "user123",
+      "proUserId": null,
+      "clientInfo": null,
+      "diagnosticPhotoUrl": "url/photo1.jpg",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "scores": {
+        "prop-1": 85,
+        "prop-2": 72,
+        "prop-3": 90,
+        "prop-4": 68,
+        "prop-5": 75
+      },
+      "recommendations": [
+        {
+          "barcode": "3661434006357",
+          "recommendedFor": ["prop-1", "prop-5"]
+        },
+        {
+          "barcode": "3661434008745",
+          "recommendedFor": ["prop-4"]
+        }
+      ]
+    },
+    {
+      "userId": null,
+      "proUserId": "pro456",
+      "clientInfo": {
+        "firstName": "Amine",
+        "lastName": "Amrani",
+        "phoneNumber": "+212612345678"
+      },
+      "diagnosticPhotoUrl": "url/photo2.jpg",
+      "timestamp": "2024-01-15T14:20:00Z",
+      "scores": {
+        "prop-1": 60,
+        "prop-2": 55,
+        "prop-3": 80,
+        "prop-4": 70,
+        "prop-5": 65
+      },
+      "recommendations": [
+        {
+          "barcode": "3661434007892",
+          "recommendedFor": ["prop-1", "prop-2"]
+        }
+      ]
+    }
+  ]
+}
